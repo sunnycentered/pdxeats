@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1bb0e9f2-8af4-45a9-a3ec-ba7f7c65f99c" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotChats">
+    <option name="panelChat">
+      <chat>
+        <option name="activeSessionId" value="1cb48653-0471-437e-9d41-64918190ff75" />
+        <option name="sessions">
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="7940a0dc-5995-4724-b297-e2641a788590" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="1cb48653-0471-437e-9d41-64918190ff75" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+        </option>
+        <option name="type" value="PANEL" />
+      </chat>
+    </option>
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/sunce/WebStormProjects/pdexeats" value="3EKZvvSIoskjrwUBqWftJEOHSoT" />
+      <entry key="_C:/Users/sunce/WebStormProjects/pdxeats" value="3EKaEEJDMKeHXKbFsDhF8L45dc6" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="6" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.6802234031955794" />
+      <entry key="MS500" value="4.2463271540789655" />
+      <entry key="S2" value="9.540462999239669" />
+      <entry key="S5" value="19.20065648183492" />
+      <entry key="S10" value="28.789015760140153" />
+      <entry key="S30" value="40.00719791141735" />
+      <entry key="S60" value="43.758654410268356" />
+      <entry key="M2" value="45.813910812947135" />
+      <entry key="M5" value="47.109294374710785" />
+      <entry key="M10" value="47.551886487972986" />
+      <entry key="M15" value="47.7006404807832" />
+      <entry key="M30" value="47.85001072367692" />
+      <entry key="H1" value="47.92493249523199" />
+      <entry key="H2" value="47.99892843287133" />
+      <entry key="H4" value="51.200122844217226" />
+      <entry key="D1" value="182.59831803004198" />
+      <entry key="W1" value="303.26630178712963" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.6038658763584426" />
+      <entry key="MS500" value="4.207892151915828" />
+      <entry key="S2" value="9.518076261559884" />
+      <entry key="S5" value="19.182102539174537" />
+      <entry key="S10" value="28.77488978398731" />
+      <entry key="S30" value="40.00057659085764" />
+      <entry key="S60" value="43.75502200290508" />
+      <entry key="M2" value="45.812006298493976" />
+      <entry key="M5" value="47.10851028074466" />
+      <entry key="M10" value="47.55149063133461" />
+      <entry key="M15" value="47.70037572259257" />
+      <entry key="M30" value="47.8498779158915" />
+      <entry key="H1" value="47.92486598382002" />
+      <entry key="H2" value="47.998895124855196" />
+      <entry key="H4" value="51.20010507550968" />
+      <entry key="D1" value="182.59830744133552" />
+      <entry key="W1" value="303.2662992737078" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EKZvvSIoskjrwUBqWftJEOHSoT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/sunce/WebStormProjects/pdxeats",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "advanced.settings",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.24374.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1bb0e9f2-8af4-45a9-a3ec-ba7f7c65f99c" name="Changes" comment="" />
+      <created>1779929456183</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779929456183</updated>
+      <workItem from="1779929457333" duration="69000" />
+      <workItem from="1779929602055" duration="133000" />
+      <workItem from="1779929768797" duration="1564000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
