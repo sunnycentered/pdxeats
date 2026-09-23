@@ -1,0 +1,35 @@
+{
+  "slug": "crimson-cocktail-amber-glow",
+  "date": "2026-09-22",
+  "title": "Crimson Pour in Amber Light",
+  "context": {
+    "food": "A deep red/maroon craft cocktail served over ice in a faceted rocks glass, garnished with a maraschino cherry and a lime wheel",
+    "setting": "Intimate cocktail bar with a polished wooden bar top, warm amber overhead lighting, and a back bar lined with liquor bottles, a metal shaker, garnish jars, and a holder of black straws",
+    "details": "Cut-crystal rocks glass with condensation, white paper napkin underneath, maraschino cherry skewered on a wooden pick, thin lime wheel tied with green cord, black stirring straw, and a faceted water glass to the right",
+    "mood": "Cozy, dimly-lit evening ambiance of a craft cocktail bar; relaxed, intimate, and inviting",
+    "likely_area": "unknown"
+  },
+  "positive_prompt": "Photorealistic close-up of a deep crimson-red craft cocktail in a cut-crystal faceted rocks glass, filled with ice and a single dark maraschino cherry on a wooden pick plus a thin lime wheel tied with green cord, a black straw resting inside, the glass sitting on a white paper napkin atop a warm honey-toned wooden bar, soft condensation on the glass, background softly blurred showing a back bar of liquor bottles, a stainless steel shaker and a faceted water glass, warm golden amber bar lighting, shallow depth of field, 768x512",
+  "negative_prompt": "blurry, low quality, cartoon, illustration, text, watermark, deformed, distorted glass, extra fingers, oversaturated, flat lighting, out of frame",
+  "comfyui": {
+    "prompt_id": "8a98e9b2-334c-4d36-85c2-bea610c61c6c",
+    "checkpoint": "z_image_turbo_bf16.safetensors",
+    "vae": "ae.safetensors",
+    "clip": "qwen_3_4b.safetensors",
+    "width": 1024,
+    "height": 1024,
+    "steps": 8,
+    "cfg": 1,
+    "sampler_name": "res_multistep",
+    "scheduler": "simple",
+    "denoise": 1,
+    "shift": 3,
+    "sampling": "flow",
+    "seed": "randomized (control_after_generate=randomize)"
+  },
+  "source_image": "C:\\Users\\sunce\\.openclaw\\workspace\\media\\inbound\\openclaw-staged-cfa5da66-1e43-4460-a513-670de42d5a86\\input-295b1292-c826-4756-8c11-3fe1b06d4cae.jpg",
+  "started_utc": "2026-09-22T12:50:11.732407Z",
+  "finished_utc": "2026-09-22T12:50:41.958491Z",
+  "hero_file": "hero.jpg",
+  "hero_source": "C:\\Users\\sunce\\ComfyUI-Shared\\output\\crimson-cocktail-amber-glow_hero_00001_.png"
+}
